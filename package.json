@@ -16,7 +16,8 @@
     "db:check": "drizzle-kit check",
     "db:up": "drizzle-kit up",
     "test": "export PLAYWRIGHT=True && pnpm exec playwright test",
-    "test:valbot": "node --experimental-strip-types --test tests/prompts/valbot.test.mjs"
+    "test:valbot": "node --experimental-strip-types --test tests/prompts/valbot.test.mjs",
+    "test:agents": "node --experimental-strip-types --test tests/agents/adapter.test.mjs"
   },
   "dependencies": {
     "@ai-sdk/gateway": "^3.0.15",
